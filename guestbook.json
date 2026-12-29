@@ -1,5 +1,7 @@
 {"v":1,"notes":[
+{"date":"2026-12-30","name":"이순신","place":"경남 사천시","day":17,"alive":false,"text":"필생즉사 필사즉생"},
+{"date":"2026-12-29","name":"폭풍의 지배자","place":"제주 서귀포시","day":32,"alive":true,"text":"사람을 믿지 마라"},
+{"date":"2026-12-29","name":"재밌돠","place":"경기 화성시 병점구","day":27,"alive":true,"text":"살았죠?"},
 {"date":"2026-12-29","name":"생존자 1","place":"경기 화성시 병점구","day":19,"alive":true,"text":"와 생존"},
 {"date":"2026-12-29","name":"와 재밌다","place":"경기 화성시 병점구","day":25,"alive":false,"text":"물자 아끼기 ㅊㅊ"}
 ]}
-
